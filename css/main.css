@@ -1,0 +1,63 @@
+body {
+  background-image: linear-gradient(
+      135deg,
+      rgba(31, 28, 44, 0.7),
+      rgba(146, 141, 171, 0.7)
+    ),
+    url("../images/16358496_rm314-adj-10.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+.glass-card,
+.glass-box {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 20px;
+  padding: 40px;
+  color: white;
+  width: 500px;
+}
+
+.form-control {
+  background: rgba(255, 255, 255, 0.2) !important;
+  border: none;
+  color: #fff;
+}
+.form-control:focus {
+  outline: none;
+  box-shadow: 0 0 6px 0 #1f1c2c;
+}
+.form-control::placeholder {
+  color: #eee;
+}
+
+.btn-custom,
+.btn-light {
+  border-radius: 12px;
+  font-weight: 600;
+  background: white;
+  color: #1f1c2c;
+  transition: 0.3s;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+.btn-custom:hover,
+.btn-light:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  backdrop-filter: blur(5px);
+}
+a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  opacity: 0.8;
+}

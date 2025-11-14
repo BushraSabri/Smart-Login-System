@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>login system</title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body class="d-flex justify-content-center align-items-center vh-100">
+    <div class="glass-card p-4 text-center">
+      <h2 class="mb-4 text-white">Create Account</h2>
+
+      <div class="mb-3">
+        <input
+          type="text"
+          id="regName"
+          class="form-control"
+          placeholder="Full Name"
+        />
+        <p id="regNameError" class="text-danger small mt-1"></p>
+      </div>
+
+      <div class="mb-3">
+        <input
+          type="email"
+          id="regEmail"
+          class="form-control"
+          placeholder="Email"
+        />
+        <p id="regEmailError" class="text-danger small mt-1"></p>
+      </div>
+
+      <div class="mb-3">
+        <input
+          type="password"
+          id="regPass"
+          class="form-control"
+          placeholder="Password"
+        />
+        <p id="regPassError" class="text-danger small mt-1"></p>
+      </div>
+
+      <button id="registerBtn" class="btn btn-light w-100 mb-3">
+        Register
+      </button>
+
+      <p class="text-white">
+        Already have an account?
+        <a href="index.html" class="text-decoration-none text-light">Login</a>
+      </p>
+    </div>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>
